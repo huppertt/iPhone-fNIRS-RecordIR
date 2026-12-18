@@ -1220,7 +1220,7 @@ private struct DashboardCategoryCard: View {
                         .font(.caption)
                         .foregroundStyle(.secondary)
                     if let latest = sessions.last {
-                        Text(referenceLabel(for: latest))
+                        Text("Latest · \(latest.startedAt.formatted(date: .abbreviated, time: .shortened))")
                             .font(.caption2)
                             .foregroundStyle(AppPalette.cyan)
                             .lineLimit(1)
