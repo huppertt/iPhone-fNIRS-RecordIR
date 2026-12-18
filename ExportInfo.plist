@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>fNIIRS RecordIR temporarily shares only your selected profile's data with a computer on your trusted local Wi-Fi network. No cloud server is used.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_fniirsrecordir._tcp</string>
+	</array>
+	<key>UIFileSharingEnabled</key>
+	<true/>
+</dict>
+</plist>
